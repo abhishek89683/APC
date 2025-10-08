@@ -1,0 +1,12 @@
+com/example/library/controller/LibraryController.class
+com/example/library/service/UserService.class
+com/example/library/repository/IssueRepository.class
+com/example/library/client/StudentClient.class
+com/example/library/model/Role.class
+com/example/library/model/Issue.class
+com/example/library/console/ConsoleApp.class
+com/example/library/model/User.class
+com/example/library/model/Student.class
+com/example/library/config/AppConfig.class
+com/example/library/service/IssueService.class
+com/example/library/repository/UserRepository.class
